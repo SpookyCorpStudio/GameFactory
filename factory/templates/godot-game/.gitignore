@@ -1,0 +1,9 @@
+# Godot 4 — fichiers générés
+.godot/
+.import/
+export.cfg
+build/
+*.translation
+
+# IMPORTANT : NE PAS ignorer export_presets.cfg (la CI en a besoin)
+!export_presets.cfg

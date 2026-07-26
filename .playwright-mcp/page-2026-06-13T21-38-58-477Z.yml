@@ -1,0 +1,10 @@
+- generic [ref=e2]:
+  - generic:
+    - generic: "Score : 0"
+    - generic: "Temps : 30"
+  - generic [ref=e4]:
+    - heading "Coin Rush" [level=1] [ref=e5]
+    - paragraph [ref=e6]:
+      - text: Attrape un max de pièces en 30 s.
+      - text: "Déplace-toi : flèches / WASD (ou touche l'écran)."
+    - button "Jouer ▶" [ref=e7] [cursor=pointer]

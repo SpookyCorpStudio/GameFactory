@@ -1,0 +1,437 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "Premium" [ref=e8] [cursor=pointer]:
+      - /url: /premium
+    - navigation [ref=e9]:
+      - link "Sign In" [ref=e11] [cursor=pointer]:
+        - /url: /account?goto=creative%3Ftype%3Duefn
+      - link "Sprites" [ref=e12] [cursor=pointer]:
+        - /url: /sprites
+      - link "Map" [ref=e14] [cursor=pointer]:
+        - /url: /
+      - link "Shop" [ref=e15] [cursor=pointer]:
+        - /url: /shop
+      - link "Cosmetics" [ref=e17] [cursor=pointer]:
+        - /url: /cosmetics
+      - link "Stats" [ref=e19] [cursor=pointer]:
+        - /url: /stats
+      - link "Creative" [ref=e21] [cursor=pointer]:
+        - /url: /creative
+      - link "Rankings" [ref=e23] [cursor=pointer]:
+        - /url: /rankings
+      - link "Guides" [ref=e25] [cursor=pointer]:
+        - /url: /guides
+      - link "More" [ref=e27] [cursor=pointer]:
+        - /url: /more
+    - img [ref=e29] [cursor=pointer]
+  - navigation:
+    - link "👋 Sign In":
+      - /url: /account?goto=creative%3Ftype%3Duefn
+    - link "🔔 Notifications":
+      - /url: /notifications
+    - link "👾 Sprites":
+      - /url: /sprites
+    - link "🌍 Map":
+      - /url: /
+    - link "🗺️ Map Evolution":
+      - /url: /map-evolution
+    - link "🔄 Map Rotation":
+      - /url: /map-rotation
+    - link "🛒 Shop":
+      - /url: /shop
+    - link "💃 Cosmetics":
+      - /url: /cosmetics
+    - link "⭐ My Wishlist":
+      - /url: /wishlist
+    - link "🎒 My Locker":
+      - /url: /locker
+    - link "👀 Leaks":
+      - /url: /cosmetics?tag=unreleased
+    - link "📈 Most Used":
+      - /url: /most-used
+    - link "📊 Cosmetic Stats":
+      - /url: /cosmetic-stats
+    - link "🆓 Free Cosmetics":
+      - /url: /free-cosmetics
+    - link "🎵 Daily Jam Tracks":
+      - /url: /daily-jam-tracks
+    - link "👑 Stats":
+      - /url: /stats
+    - link "2025 Wrapped":
+      - /url: /wrapped
+    - link "🏝️ Creative":
+      - /url: /creative
+    - link "👥 Player Count":
+      - /url: /player-count
+    - link "🧑‍🎨 Creators":
+      - /url: /creators
+    - link "🔍 Discover":
+      - /url: /discover
+    - link "🗂️ My Collections":
+      - /url: /collections
+    - link "🔥 Rankings":
+      - /url: /rankings
+    - link "⚙️ Pro Settings":
+      - /url: /pro-settings
+    - link "🔫 Weapons":
+      - /url: /weapons
+    - link "💯 XP Calculator":
+      - /url: /xp
+    - link "📗 Lorebook":
+      - /url: /story
+    - link "⌛ Season Countdown":
+      - /url: /season-countdown
+    - link "Community":
+      - /url: /community
+      - img
+      - text: Community
+    - link "📰 News":
+      - /url: /news
+    - link "🖼️ Assets":
+      - /url: /assets
+  - generic [ref=e34]:
+    - heading "Most Played UEFN Maps" [level=1] [ref=e35]
+    - generic [ref=e36]:
+      - link "All" [ref=e37] [cursor=pointer]:
+        - /url: /creative
+      - link [ref=e38] [cursor=pointer]:
+        - /url: /collection?id=favorites
+        - img [ref=e39]
+      - link [ref=e41] [cursor=pointer]:
+        - /url: /creative?type=uefn
+        - img [ref=e42]
+      - link [ref=e43] [cursor=pointer]:
+        - /url: /creative?type=1.0
+        - img [ref=e44]
+      - link [ref=e45] [cursor=pointer]:
+        - /url: /creative?type=lego
+        - img [ref=e46]
+      - link [ref=e47] [cursor=pointer]:
+        - /url: /creative?type=racing
+        - img [ref=e48]
+      - link [ref=e49] [cursor=pointer]:
+        - /url: /creative?type=fallguys
+        - img [ref=e50]
+      - link [ref=e51] [cursor=pointer]:
+        - /url: /creative?type=tmnt
+        - img [ref=e52]
+      - link [ref=e53] [cursor=pointer]:
+        - /url: /creative?type=twdu
+        - img [ref=e54]
+      - link [ref=e55] [cursor=pointer]:
+        - /url: /creative?type=squidgame
+        - img [ref=e56]
+      - link [ref=e57] [cursor=pointer]:
+        - /url: /creative?type=kpdh
+        - img [ref=e58]
+      - link [ref=e59] [cursor=pointer]:
+        - /url: /creative?type=starwars
+        - img [ref=e60]
+    - generic [ref=e62]:
+      - textbox "SEARCH" [ref=e64]
+      - generic [ref=e65] [cursor=pointer]: Tag
+      - generic [ref=e66] [cursor=pointer]: Feature
+      - generic [ref=e67] [cursor=pointer]: Release Date
+      - generic [ref=e68] [cursor=pointer]: Filters
+      - generic [ref=e69] [cursor=pointer]: Sort By
+      - generic [ref=e70] [cursor=pointer]:
+        - text: Hide Epic Maps?
+        - checkbox "Hide Epic Maps?" [ref=e71]
+      - generic [ref=e72]:
+        - img [ref=e74] [cursor=pointer]
+        - img [ref=e80] [cursor=pointer]
+    - generic [ref=e82]:
+      - link "GO UP FOR BRAINROTS 31.7K GO UP FOR BRAINROTS" [ref=e83] [cursor=pointer]:
+        - /url: /island/7875-7934-3852
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - img "GO UP FOR BRAINROTS" [ref=e86]
+            - generic [ref=e87]:
+              - img [ref=e88]
+              - text: 31.7K
+          - heading "GO UP FOR BRAINROTS" [level=3] [ref=e90]
+      - link "STEAL THE BRAINROT 18K STEAL THE BRAINROT" [ref=e91] [cursor=pointer]:
+        - /url: /island/3225-0366-8885
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - img "STEAL THE BRAINROT" [ref=e94]
+            - generic [ref=e95]:
+              - img [ref=e96]
+              - text: 18K
+          - heading "STEAL THE BRAINROT" [level=3] [ref=e98]
+      - link "🐐 GO GOATED! Zone Wars 🌀 11.3K 🐐 GO GOATED! Zone Wars 🌀" [ref=e99] [cursor=pointer]:
+        - /url: /island/3305-1551-7747
+        - generic [ref=e100]:
+          - generic [ref=e101]:
+            - img "🐐 GO GOATED! Zone Wars 🌀" [ref=e102]
+            - generic [ref=e103]:
+              - img [ref=e104]
+              - text: 11.3K
+          - heading "🐐 GO GOATED! Zone Wars 🌀" [level=3] [ref=e106]
+      - link "CRAZY RED VS BLUE 🔴🔵 10.6K CRAZY RED VS BLUE 🔴🔵" [ref=e107] [cursor=pointer]:
+        - /url: /island/2898-7886-8847
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - img "CRAZY RED VS BLUE 🔴🔵" [ref=e110]
+            - generic [ref=e111]:
+              - img [ref=e112]
+              - text: 10.6K
+          - heading "CRAZY RED VS BLUE 🔴🔵" [level=3] [ref=e114]
+      - link "FIGHT THE BRAINROT 10.3K FIGHT THE BRAINROT" [ref=e115] [cursor=pointer]:
+        - /url: /island/6980-2761-9936
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - img "FIGHT THE BRAINROT" [ref=e118]
+            - generic [ref=e119]:
+              - img [ref=e120]
+              - text: 10.3K
+          - heading "FIGHT THE BRAINROT" [level=3] [ref=e122]
+      - link "Kick a Lucky Rot 8.8K Kick a Lucky Rot" [ref=e123] [cursor=pointer]:
+        - /url: /island/2118-2046-4129
+        - generic [ref=e124]:
+          - generic [ref=e125]:
+            - img "Kick a Lucky Rot" [ref=e126]
+            - generic [ref=e127]:
+              - img [ref=e128]
+              - text: 8.8K
+          - heading "Kick a Lucky Rot" [level=3] [ref=e130]
+      - link "PILLARS 8.7K PILLARS" [ref=e131] [cursor=pointer]:
+        - /url: /island/7786-0958-2481
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - img "PILLARS" [ref=e134]
+            - generic [ref=e135]:
+              - img [ref=e136]
+              - text: 8.7K
+          - heading "PILLARS" [level=3] [ref=e138]
+      - link "BOX PVP 7.3K BOX PVP" [ref=e139] [cursor=pointer]:
+        - /url: /island/2515-6266-7600
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - img "BOX PVP" [ref=e142]
+            - generic [ref=e143]:
+              - img [ref=e144]
+              - text: 7.3K
+          - heading "BOX PVP" [level=3] [ref=e146]
+      - link "Piece Control 2v2 🎯 5.6K Piece Control 2v2 🎯" [ref=e147] [cursor=pointer]:
+        - /url: /island/0148-0322-5437
+        - generic [ref=e148]:
+          - generic [ref=e149]:
+            - img "Piece Control 2v2 🎯" [ref=e150]
+            - generic [ref=e151]:
+              - img [ref=e152]
+              - text: 5.6K
+          - heading "Piece Control 2v2 🎯" [level=3] [ref=e154]
+      - link "Bed Wars 5.6K Bed Wars" [ref=e155] [cursor=pointer]:
+        - /url: /island/7048-8422-2298
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - img "Bed Wars" [ref=e158]
+            - generic [ref=e159]:
+              - img [ref=e160]
+              - text: 5.6K
+          - heading "Bed Wars" [level=3] [ref=e162]
+      - link "Brainrot Card Battle 5K Brainrot Card Battle" [ref=e163] [cursor=pointer]:
+        - /url: /island/8573-7734-5547
+        - generic [ref=e164]:
+          - generic [ref=e165]:
+            - img "Brainrot Card Battle" [ref=e166]
+            - generic [ref=e167]:
+              - img [ref=e168]
+              - text: 5K
+          - heading "Brainrot Card Battle" [level=3] [ref=e170]
+      - link "Murder Mystery 4.7K Murder Mystery" [ref=e171] [cursor=pointer]:
+        - /url: /island/5253-8468-3364
+        - generic [ref=e172]:
+          - generic [ref=e173]:
+            - img "Murder Mystery" [ref=e174]
+            - generic [ref=e175]:
+              - img [ref=e176]
+              - text: 4.7K
+          - heading "Murder Mystery" [level=3] [ref=e178]
+      - link "SUPER PILLARS 4.5K SUPER PILLARS" [ref=e179] [cursor=pointer]:
+        - /url: /island/4540-2792-0054
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - img "SUPER PILLARS" [ref=e182]
+            - generic [ref=e183]:
+              - img [ref=e184]
+              - text: 4.5K
+          - heading "SUPER PILLARS" [level=3] [ref=e186]
+      - link "TILTED ZONE WARS ⭐ (AM) 3.8K TILTED ZONE WARS ⭐ (AM)" [ref=e187] [cursor=pointer]:
+        - /url: /island/3729-0643-9775
+        - generic [ref=e188]:
+          - generic [ref=e189]:
+            - img "TILTED ZONE WARS ⭐ (AM)" [ref=e190]
+            - generic [ref=e191]:
+              - img [ref=e192]
+              - text: 3.8K
+          - heading "TILTED ZONE WARS ⭐ (AM)" [level=3] [ref=e194]
+      - link "1v1 Build Fight [Rezon] 3.8K 1v1 Build Fight [Rezon]" [ref=e195] [cursor=pointer]:
+        - /url: /island/7835-3901-1999
+        - generic [ref=e196]:
+          - generic [ref=e197]:
+            - img "1v1 Build Fight [Rezon]" [ref=e198]
+            - generic [ref=e199]:
+              - img [ref=e200]
+              - text: 3.8K
+          - heading "1v1 Build Fight [Rezon]" [level=3] [ref=e202]
+      - link "The Pit - Free For All 3.6K The Pit - Free For All" [ref=e203] [cursor=pointer]:
+        - /url: /island/4590-4493-7113
+        - generic [ref=e204]:
+          - generic [ref=e205]:
+            - img "The Pit - Free For All" [ref=e206]
+            - generic [ref=e207]:
+              - img [ref=e208]
+              - text: 3.6K
+          - heading "The Pit - Free For All" [level=3] [ref=e210]
+      - link "BACKROOMS [ROGUELIKE] 3.5K BACKROOMS [ROGUELIKE]" [ref=e211] [cursor=pointer]:
+        - /url: /island/1316-2698-6957
+        - generic [ref=e212]:
+          - generic [ref=e213]:
+            - img "BACKROOMS [ROGUELIKE]" [ref=e214]
+            - generic [ref=e215]:
+              - img [ref=e216]
+              - text: 3.5K
+          - heading "BACKROOMS [ROGUELIKE]" [level=3] [ref=e218]
+      - link "1v1 Build Fights! [4.6.4] 3.4K 1v1 Build Fights! [4.6.4]" [ref=e219] [cursor=pointer]:
+        - /url: /island/1832-0431-4852
+        - generic [ref=e220]:
+          - generic [ref=e221]:
+            - img "1v1 Build Fights! [4.6.4]" [ref=e222]
+            - generic [ref=e223]:
+              - img [ref=e224]
+              - text: 3.4K
+          - heading "1v1 Build Fights! [4.6.4]" [level=3] [ref=e226]
+      - link "the Last STORM 🌀 - 2v2 سكرمز العاصفه 3.4K the Last STORM 🌀 - 2v2 سكرمز العاصفه" [ref=e227] [cursor=pointer]:
+        - /url: /island/7441-9489-4182
+        - generic [ref=e228]:
+          - generic [ref=e229]:
+            - img "the Last STORM 🌀 - 2v2 سكرمز العاصفه" [ref=e230]
+            - generic [ref=e231]:
+              - img [ref=e232]
+              - text: 3.4K
+          - heading "the Last STORM 🌀 - 2v2 سكرمز العاصفه" [level=3] [ref=e234]
+      - link "BRAINROT TOWER DEFENSE 2.8K BRAINROT TOWER DEFENSE" [ref=e235] [cursor=pointer]:
+        - /url: /island/5488-9032-1549
+        - generic [ref=e236]:
+          - generic [ref=e237]:
+            - img "BRAINROT TOWER DEFENSE" [ref=e238]
+            - generic [ref=e239]:
+              - img [ref=e240]
+              - text: 2.8K
+          - heading "BRAINROT TOWER DEFENSE" [level=3] [ref=e242]
+      - link "Only Up Fortnite! 🌄 2.4K Only Up Fortnite! 🌄" [ref=e243] [cursor=pointer]:
+        - /url: /island/4366-9611-6988
+        - generic [ref=e244]:
+          - generic [ref=e245]:
+            - img "Only Up Fortnite! 🌄" [ref=e246]
+            - generic [ref=e247]:
+              - img [ref=e248]
+              - text: 2.4K
+          - heading "Only Up Fortnite! 🌄" [level=3] [ref=e250]
+      - link "KICK THE LUCKY BLOCK [BRAINROT] 2.2K KICK THE LUCKY BLOCK [BRAINROT]" [ref=e251] [cursor=pointer]:
+        - /url: /island/5184-8602-9262
+        - generic [ref=e252]:
+          - generic [ref=e253]:
+            - img "KICK THE LUCKY BLOCK [BRAINROT]" [ref=e254]
+            - generic [ref=e255]:
+              - img [ref=e256]
+              - text: 2.2K
+          - heading "KICK THE LUCKY BLOCK [BRAINROT]" [level=3] [ref=e258]
+      - link "MECHANICS TRAINING V5 🎯 2.2K MECHANICS TRAINING V5 🎯" [ref=e259] [cursor=pointer]:
+        - /url: /island/2424-4344-7824
+        - generic [ref=e260]:
+          - generic [ref=e261]:
+            - img "MECHANICS TRAINING V5 🎯" [ref=e262]
+            - generic [ref=e263]:
+              - img [ref=e264]
+              - text: 2.2K
+          - heading "MECHANICS TRAINING V5 🎯" [level=3] [ref=e266]
+      - link "FRUITS VS BRAINROTS 2.2K FRUITS VS BRAINROTS" [ref=e267] [cursor=pointer]:
+        - /url: /island/4554-4413-1515
+        - generic [ref=e268]:
+          - generic [ref=e269]:
+            - img "FRUITS VS BRAINROTS" [ref=e270]
+            - generic [ref=e271]:
+              - img [ref=e272]
+              - text: 2.2K
+          - heading "FRUITS VS BRAINROTS" [level=3] [ref=e274]
+      - link "MIC UP 🔊 PROXIMITY CHAT 1.9K MIC UP 🔊 PROXIMITY CHAT" [ref=e275] [cursor=pointer]:
+        - /url: /island/6462-6469-4435
+        - generic [ref=e276]:
+          - generic [ref=e277]:
+            - img "MIC UP 🔊 PROXIMITY CHAT" [ref=e278]
+            - generic [ref=e279]:
+              - img [ref=e280]
+              - text: 1.9K
+          - heading "MIC UP 🔊 PROXIMITY CHAT" [level=3] [ref=e282]
+      - link "SUPER RED VS BLUE 1.9K SUPER RED VS BLUE" [ref=e283] [cursor=pointer]:
+        - /url: /island/2786-2114-8349
+        - generic [ref=e284]:
+          - generic [ref=e285]:
+            - img "SUPER RED VS BLUE" [ref=e286]
+            - generic [ref=e287]:
+              - img [ref=e288]
+              - text: 1.9K
+          - heading "SUPER RED VS BLUE" [level=3] [ref=e290]
+      - link "ESCAPE FROM PRISON [ROGUELIKE] 1.7K ESCAPE FROM PRISON [ROGUELIKE]" [ref=e291] [cursor=pointer]:
+        - /url: /island/0630-7533-2925
+        - generic [ref=e292]:
+          - generic [ref=e293]:
+            - img "ESCAPE FROM PRISON [ROGUELIKE]" [ref=e294]
+            - generic [ref=e295]:
+              - img [ref=e296]
+              - text: 1.7K
+          - heading "ESCAPE FROM PRISON [ROGUELIKE]" [level=3] [ref=e298]
+      - link "MEGA 1V1 ALL GUNS & VEHICLES 1.7K MEGA 1V1 ALL GUNS & VEHICLES" [ref=e299] [cursor=pointer]:
+        - /url: /island/3533-5211-7130
+        - generic [ref=e300]:
+          - generic [ref=e301]:
+            - img "MEGA 1V1 ALL GUNS & VEHICLES" [ref=e302]
+            - generic [ref=e303]:
+              - img [ref=e304]
+              - text: 1.7K
+          - heading "MEGA 1V1 ALL GUNS & VEHICLES" [level=3] [ref=e306]
+    - generic [ref=e307]:
+      - link "Previous page":
+        - /url: /creative?type=uefn&page=0
+        - img
+      - text: Page 1
+      - link "Next page" [ref=e308] [cursor=pointer]:
+        - /url: /creative?type=uefn&page=2
+        - img [ref=e309]
+  - contentinfo [ref=e312]:
+    - link "Contact" [ref=e313] [cursor=pointer]:
+      - /url: https://x.com/FortniteDotGG
+    - link "About" [ref=e314] [cursor=pointer]:
+      - /url: /about
+    - link "Privacy" [ref=e315] [cursor=pointer]:
+      - /url: /legal?privacy
+    - link "Terms" [ref=e316] [cursor=pointer]:
+      - /url: /legal?terms
+  - dialog "Fortnite.GG asks for your consent to use your personal data for the following purposes:" [active] [ref=e321]:
+    - generic [ref=e323]:
+      - generic [ref=e324]:
+        - img "Welcome to Fortnite.GG" [ref=e327]
+        - heading "Fortnite.GG asks for your consent to use your personal data for the following purposes:" [level=1] [ref=e328]
+      - list [ref=e330]:
+        - listitem [ref=e331]:
+          - img [ref=e334]
+          - generic [ref=e336]: Personalised advertising and content, advertising and content measurement, audience research and services development
+        - listitem [ref=e337]:
+          - img [ref=e340]
+          - generic [ref=e342]: Store and/or access information on a device
+      - button "Learn more" [ref=e343] [cursor=pointer]:
+        - img [ref=e346]
+        - generic [ref=e348]: Learn more
+      - generic [ref=e349]:
+        - paragraph [ref=e350]:
+          - text: Your personal data will be processed and information from your device (cookies, unique identifiers, and other device data) may be stored by, accessed by and shared with 637 partners, or used specifically by this site. We and our partners may use precise geolocation data.
+          - button "List of partners." [ref=e351] [cursor=pointer]
+        - paragraph [ref=e352]: Some vendors may process your personal data on the basis of legitimate interest, which you can object to by managing your options below. Look for a link at the bottom of this page or in the site menu to manage or withdraw consent in privacy and cookie settings.
+    - generic [ref=e355]:
+      - button "Consent" [ref=e356] [cursor=pointer]:
+        - paragraph [ref=e358]: Consent
+      - button "Manage options" [ref=e359] [cursor=pointer]:
+        - paragraph [ref=e361]: Manage options

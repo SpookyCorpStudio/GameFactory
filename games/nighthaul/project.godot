@@ -1,0 +1,28 @@
+; NIGHTHAUL - horreur-extraction 3D solo
+; config_version=5 => Godot 4.x
+
+config_version=5
+
+[application]
+
+config/name="NIGHTHAUL"
+config/description="Horreur-extraction 3D solo. Vole le loot, evite le monstre, extrais-toi."
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*res://scripts/autoload/GameManager.gd"
+AudioManager="*res://scripts/autoload/AudioManager.gd"
+SceneLoader="*res://scripts/autoload/SceneLoader.gd"
+
+[display]
+
+window/size/viewport_width=1152
+window/size/viewport_height=648
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

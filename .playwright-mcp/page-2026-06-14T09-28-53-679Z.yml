@@ -1,0 +1,987 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "Premium" [ref=e8] [cursor=pointer]:
+      - /url: /premium
+    - navigation [ref=e9]:
+      - link "Sign In" [ref=e11] [cursor=pointer]:
+        - /url: /account?goto=player-count
+      - link "Sprites" [ref=e12] [cursor=pointer]:
+        - /url: /sprites
+      - link "Map" [ref=e14] [cursor=pointer]:
+        - /url: /
+      - link "Shop" [ref=e15] [cursor=pointer]:
+        - /url: /shop
+      - link "Cosmetics" [ref=e17] [cursor=pointer]:
+        - /url: /cosmetics
+      - link "Stats" [ref=e19] [cursor=pointer]:
+        - /url: /stats
+      - link "Creative" [ref=e21] [cursor=pointer]:
+        - /url: /creative
+      - link "Rankings" [ref=e23] [cursor=pointer]:
+        - /url: /rankings
+      - link "Guides" [ref=e25] [cursor=pointer]:
+        - /url: /guides
+      - link "More" [ref=e27] [cursor=pointer]:
+        - /url: /more
+    - img [ref=e29] [cursor=pointer]
+  - navigation:
+    - link "👋 Sign In":
+      - /url: /account?goto=player-count
+    - link "🔔 Notifications":
+      - /url: /notifications
+    - link "👾 Sprites":
+      - /url: /sprites
+    - link "🌍 Map":
+      - /url: /
+    - link "🗺️ Map Evolution":
+      - /url: /map-evolution
+    - link "🔄 Map Rotation":
+      - /url: /map-rotation
+    - link "🛒 Shop":
+      - /url: /shop
+    - link "💃 Cosmetics":
+      - /url: /cosmetics
+    - link "⭐ My Wishlist":
+      - /url: /wishlist
+    - link "🎒 My Locker":
+      - /url: /locker
+    - link "👀 Leaks":
+      - /url: /cosmetics?tag=unreleased
+    - link "📈 Most Used":
+      - /url: /most-used
+    - link "📊 Cosmetic Stats":
+      - /url: /cosmetic-stats
+    - link "🆓 Free Cosmetics":
+      - /url: /free-cosmetics
+    - link "🎵 Daily Jam Tracks":
+      - /url: /daily-jam-tracks
+    - link "👑 Stats":
+      - /url: /stats
+    - link "2025 Wrapped":
+      - /url: /wrapped
+    - link "🏝️ Creative":
+      - /url: /creative
+    - link "👥 Player Count":
+      - /url: /player-count
+    - link "🧑‍🎨 Creators":
+      - /url: /creators
+    - link "🔍 Discover":
+      - /url: /discover
+    - link "🗂️ My Collections":
+      - /url: /collections
+    - link "🔥 Rankings":
+      - /url: /rankings
+    - link "⚙️ Pro Settings":
+      - /url: /pro-settings
+    - link "🔫 Weapons":
+      - /url: /weapons
+    - link "💯 XP Calculator":
+      - /url: /xp
+    - link "📗 Lorebook":
+      - /url: /story
+    - link "⌛ Season Countdown":
+      - /url: /season-countdown
+    - link "Community":
+      - /url: /community
+      - img
+      - text: Community
+    - link "📰 News":
+      - /url: /news
+    - link "🖼️ Assets":
+      - /url: /assets
+  - generic [ref=e34]:
+    - heading "Fortnite Player Count" [level=1] [ref=e35]
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - generic [ref=e39]: 878,080
+          - generic [ref=e40]: Players right now
+        - generic [ref=e41]:
+          - generic [ref=e42]: 1,772,852
+          - generic [ref=e43]: 24-hour peak
+        - generic [ref=e44]:
+          - generic [ref=e45]: 14,343,880
+          - generic [ref=e46]:
+            - text: All-time peak
+            - time [ref=e47]: il y a 1,6 an
+      - generic [ref=e51]:
+        - generic [ref=e52] [cursor=pointer]: 1H
+        - generic [ref=e53] [cursor=pointer]: 1D
+        - generic [ref=e54] [cursor=pointer]: 1W
+        - generic [ref=e55] [cursor=pointer]: 1M
+        - generic [ref=e56] [cursor=pointer]: 1Y
+        - generic [ref=e57] [cursor=pointer]: ALL
+        - generic [ref=e59] [cursor=pointer]: HIDE TABLE
+      - table [ref=e63]:
+        - rowgroup [ref=e64]:
+          - row "Time Peak Gain % Gain Average Avg Gain Avg % Gain Estimated Earnings" [ref=e65]:
+            - columnheader "Time" [ref=e66] [cursor=pointer]
+            - columnheader "Peak" [ref=e67] [cursor=pointer]
+            - columnheader "Gain" [ref=e68] [cursor=pointer]
+            - columnheader "% Gain" [ref=e69] [cursor=pointer]
+            - columnheader "Average" [ref=e70] [cursor=pointer]
+            - columnheader "Avg Gain" [ref=e71] [cursor=pointer]
+            - columnheader "Avg % Gain" [ref=e72] [cursor=pointer]
+            - columnheader "Estimated Earnings" [ref=e73] [cursor=pointer]
+        - rowgroup [ref=e74]:
+          - row "11:00 - 12:00 912,547 +18,492 +2.1% 875,618 +16,434 +1.9% $7K - $26.3K" [ref=e75]:
+            - cell "11:00 - 12:00" [ref=e76]
+            - cell "912,547" [ref=e77]
+            - cell "+18,492" [ref=e78]
+            - cell "+2.1%" [ref=e79]
+            - cell "875,618" [ref=e80]
+            - cell "+16,434" [ref=e81]
+            - cell "+1.9%" [ref=e82]
+            - cell "$7K - $26.3K" [ref=e83]
+          - row "10:00 - 11:00 894,055 +4,575 +0.5% 859,184 -666 -0.1% $13.7K - $51.6K" [ref=e84]:
+            - cell "10:00 - 11:00" [ref=e85]
+            - cell "894,055" [ref=e86]
+            - cell "+4,575" [ref=e87]
+            - cell "+0.5%" [ref=e88]
+            - cell "859,184" [ref=e89]
+            - cell "-666" [ref=e90]
+            - cell "-0.1%" [ref=e91]
+            - cell "$13.7K - $51.6K" [ref=e92]
+          - row "09:00 - 10:00 889,480 -34,707 -3.8% 859,850 -23,695 -2.7% $13.8K - $51.6K" [ref=e93]:
+            - cell "09:00 - 10:00" [ref=e94]
+            - cell "889,480" [ref=e95]
+            - cell "-34,707" [ref=e96]
+            - cell "-3.8%" [ref=e97]
+            - cell "859,850" [ref=e98]
+            - cell "-23,695" [ref=e99]
+            - cell "-2.7%" [ref=e100]
+            - cell "$13.8K - $51.6K" [ref=e101]
+          - row "08:00 - 09:00 924,187 -119,629 -11.5% 883,545 -78,914 -8.2% $14.1K - $53K" [ref=e102]:
+            - cell "08:00 - 09:00" [ref=e103]
+            - cell "924,187" [ref=e104]
+            - cell "-119,629" [ref=e105]
+            - cell "-11.5%" [ref=e106]
+            - cell "883,545" [ref=e107]
+            - cell "-78,914" [ref=e108]
+            - cell "-8.2%" [ref=e109]
+            - cell "$14.1K - $53K" [ref=e110]
+          - row "07:00 - 08:00 1,043,816 -89,107 -7.9% 962,459 -102,629 -9.6% $15.4K - $57.7K" [ref=e111]:
+            - cell "07:00 - 08:00" [ref=e112]
+            - cell "1,043,816" [ref=e113]
+            - cell "-89,107" [ref=e114]
+            - cell "-7.9%" [ref=e115]
+            - cell "962,459" [ref=e116]
+            - cell "-102,629" [ref=e117]
+            - cell "-9.6%" [ref=e118]
+            - cell "$15.4K - $57.7K" [ref=e119]
+          - row "06:00 - 07:00 1,132,923 -100,383 -8.1% 1,065,088 -85,600 -7.4% $17K - $63.9K" [ref=e120]:
+            - cell "06:00 - 07:00" [ref=e121]
+            - cell "1,132,923" [ref=e122]
+            - cell "-100,383" [ref=e123]
+            - cell "-8.1%" [ref=e124]
+            - cell "1,065,088" [ref=e125]
+            - cell "-85,600" [ref=e126]
+            - cell "-7.4%" [ref=e127]
+            - cell "$17K - $63.9K" [ref=e128]
+          - row "05:00 - 06:00 1,233,306 -126,053 -9.3% 1,150,688 -148,039 -11.4% $18.4K - $69K" [ref=e129]:
+            - cell "05:00 - 06:00" [ref=e130]
+            - cell "1,233,306" [ref=e131]
+            - cell "-126,053" [ref=e132]
+            - cell "-9.3%" [ref=e133]
+            - cell "1,150,688" [ref=e134]
+            - cell "-148,039" [ref=e135]
+            - cell "-11.4%" [ref=e136]
+            - cell "$18.4K - $69K" [ref=e137]
+          - row "04:00 - 05:00 1,359,359 +1,834 +0.1% 1,298,727 +30,186 +2.4% $20.8K - $77.9K" [ref=e138]:
+            - cell "04:00 - 05:00" [ref=e139]
+            - cell "1,359,359" [ref=e140]
+            - cell "+1,834" [ref=e141]
+            - cell "+0.1%" [ref=e142]
+            - cell "1,298,727" [ref=e143]
+            - cell "+30,186" [ref=e144]
+            - cell "+2.4%" [ref=e145]
+            - cell "$20.8K - $77.9K" [ref=e146]
+          - row "03:00 - 04:00 1,357,525 +76,910 +6.0% 1,268,541 +72,017 +6.0% $20.3K - $76.1K" [ref=e147]:
+            - cell "03:00 - 04:00" [ref=e148]
+            - cell "1,357,525" [ref=e149]
+            - cell "+76,910" [ref=e150]
+            - cell "+6.0%" [ref=e151]
+            - cell "1,268,541" [ref=e152]
+            - cell "+72,017" [ref=e153]
+            - cell "+6.0%" [ref=e154]
+            - cell "$20.3K - $76.1K" [ref=e155]
+          - row "02:00 - 03:00 1,280,615 +32,526 +2.6% 1,196,524 +12,729 +1.1% $19.1K - $71.8K" [ref=e156]:
+            - cell "02:00 - 03:00" [ref=e157]
+            - cell "1,280,615" [ref=e158]
+            - cell "+32,526" [ref=e159]
+            - cell "+2.6%" [ref=e160]
+            - cell "1,196,524" [ref=e161]
+            - cell "+12,729" [ref=e162]
+            - cell "+1.1%" [ref=e163]
+            - cell "$19.1K - $71.8K" [ref=e164]
+          - row "01:00 - 02:00 1,248,089 -172,461 -12.1% 1,183,795 -108,131 -8.4% $18.9K - $71K" [ref=e165]:
+            - cell "01:00 - 02:00" [ref=e166]
+            - cell "1,248,089" [ref=e167]
+            - cell "-172,461" [ref=e168]
+            - cell "-12.1%" [ref=e169]
+            - cell "1,183,795" [ref=e170]
+            - cell "-108,131" [ref=e171]
+            - cell "-8.4%" [ref=e172]
+            - cell "$18.9K - $71K" [ref=e173]
+          - row "00:00 - 01:00 1,420,550 -186,198 -11.6% 1,291,926 -217,398 -14.4% $20.7K - $77.5K" [ref=e174]:
+            - cell "00:00 - 01:00" [ref=e175]
+            - cell "1,420,550" [ref=e176]
+            - cell "-186,198" [ref=e177]
+            - cell "-11.6%" [ref=e178]
+            - cell "1,291,926" [ref=e179]
+            - cell "-217,398" [ref=e180]
+            - cell "-14.4%" [ref=e181]
+            - cell "$20.7K - $77.5K" [ref=e182]
+          - row "23:00 - 00:00 1,606,748 -166,104 -9.4% 1,509,324 -180,532 -10.7% $24.1K - $90.6K" [ref=e183]:
+            - cell "23:00 - 00:00" [ref=e184]
+            - cell "1,606,748" [ref=e185]
+            - cell "-166,104" [ref=e186]
+            - cell "-9.4%" [ref=e187]
+            - cell "1,509,324" [ref=e188]
+            - cell "-180,532" [ref=e189]
+            - cell "-10.7%" [ref=e190]
+            - cell "$24.1K - $90.6K" [ref=e191]
+          - row "22:00 - 23:00 1,772,852 +46,572 +2.7% 1,689,856 +168,844 +11.1% $27K - $101.4K" [ref=e192]:
+            - cell "22:00 - 23:00" [ref=e193]
+            - cell "1,772,852" [ref=e194]
+            - cell "+46,572" [ref=e195]
+            - cell "+2.7%" [ref=e196]
+            - cell "1,689,856" [ref=e197]
+            - cell "+168,844" [ref=e198]
+            - cell "+11.1%" [ref=e199]
+            - cell "$27K - $101.4K" [ref=e200]
+          - row "21:00 - 22:00 1,726,280 +224,272 +14.9% 1,521,012 +102,126 +7.2% $24.3K - $91.3K" [ref=e201]:
+            - cell "21:00 - 22:00" [ref=e202]
+            - cell "1,726,280" [ref=e203]
+            - cell "+224,272" [ref=e204]
+            - cell "+14.9%" [ref=e205]
+            - cell "1,521,012" [ref=e206]
+            - cell "+102,126" [ref=e207]
+            - cell "+7.2%" [ref=e208]
+            - cell "$24.3K - $91.3K" [ref=e209]
+          - row "20:00 - 21:00 1,502,008 +63,498 +4.4% 1,418,886 +48,825 +3.6% $22.7K - $85.1K" [ref=e210]:
+            - cell "20:00 - 21:00" [ref=e211]
+            - cell "1,502,008" [ref=e212]
+            - cell "+63,498" [ref=e213]
+            - cell "+4.4%" [ref=e214]
+            - cell "1,418,886" [ref=e215]
+            - cell "+48,825" [ref=e216]
+            - cell "+3.6%" [ref=e217]
+            - cell "$22.7K - $85.1K" [ref=e218]
+          - row "19:00 - 20:00 1,438,510 +19,206 +1.4% 1,370,061 +19,957 +1.5% $21.9K - $82.2K" [ref=e219]:
+            - cell "19:00 - 20:00" [ref=e220]
+            - cell "1,438,510" [ref=e221]
+            - cell "+19,206" [ref=e222]
+            - cell "+1.4%" [ref=e223]
+            - cell "1,370,061" [ref=e224]
+            - cell "+19,957" [ref=e225]
+            - cell "+1.5%" [ref=e226]
+            - cell "$21.9K - $82.2K" [ref=e227]
+          - row "18:00 - 19:00 1,419,304 +62,745 +4.6% 1,350,104 +67,006 +5.2% $21.6K - $81K" [ref=e228]:
+            - cell "18:00 - 19:00" [ref=e229]
+            - cell "1,419,304" [ref=e230]
+            - cell "+62,745" [ref=e231]
+            - cell "+4.6%" [ref=e232]
+            - cell "1,350,104" [ref=e233]
+            - cell "+67,006" [ref=e234]
+            - cell "+5.2%" [ref=e235]
+            - cell "$21.6K - $81K" [ref=e236]
+          - row "17:00 - 18:00 1,356,559 -399,097 -22.7% 1,283,098 -187,059 -12.7% $20.5K - $77K" [ref=e237]:
+            - cell "17:00 - 18:00" [ref=e238]
+            - cell "1,356,559" [ref=e239]
+            - cell "-399,097" [ref=e240]
+            - cell "-22.7%" [ref=e241]
+            - cell "1,283,098" [ref=e242]
+            - cell "-187,059" [ref=e243]
+            - cell "-12.7%" [ref=e244]
+            - cell "$20.5K - $77K" [ref=e245]
+          - row "16:00 - 17:00 1,755,656 +94,948 +5.7% 1,470,157 +91,476 +6.6% $23.5K - $88.2K" [ref=e246]:
+            - cell "16:00 - 17:00" [ref=e247]
+            - cell "1,755,656" [ref=e248]
+            - cell "+94,948" [ref=e249]
+            - cell "+5.7%" [ref=e250]
+            - cell "1,470,157" [ref=e251]
+            - cell "+91,476" [ref=e252]
+            - cell "+6.6%" [ref=e253]
+            - cell "$23.5K - $88.2K" [ref=e254]
+          - row "15:00 - 16:00 1,660,708 +375,781 +29.2% 1,378,681 +223,857 +19.4% $22.1K - $82.7K" [ref=e255]:
+            - cell "15:00 - 16:00" [ref=e256]
+            - cell "1,660,708" [ref=e257]
+            - cell "+375,781" [ref=e258]
+            - cell "+29.2%" [ref=e259]
+            - cell "1,378,681" [ref=e260]
+            - cell "+223,857" [ref=e261]
+            - cell "+19.4%" [ref=e262]
+            - cell "$22.1K - $82.7K" [ref=e263]
+          - row "14:00 - 15:00 1,284,927 +72,226 +6.0% 1,154,824 +76,338 +7.1% $18.5K - $69.3K" [ref=e264]:
+            - cell "14:00 - 15:00" [ref=e265]
+            - cell "1,284,927" [ref=e266]
+            - cell "+72,226" [ref=e267]
+            - cell "+6.0%" [ref=e268]
+            - cell "1,154,824" [ref=e269]
+            - cell "+76,338" [ref=e270]
+            - cell "+7.1%" [ref=e271]
+            - cell "$18.5K - $69.3K" [ref=e272]
+          - row "13:00 - 14:00 1,212,701 +178,668 +17.3% 1,078,486 +175,959 +19.5% $17.3K - $64.7K" [ref=e273]:
+            - cell "13:00 - 14:00" [ref=e274]
+            - cell "1,212,701" [ref=e275]
+            - cell "+178,668" [ref=e276]
+            - cell "+17.3%" [ref=e277]
+            - cell "1,078,486" [ref=e278]
+            - cell "+175,959" [ref=e279]
+            - cell "+19.5%" [ref=e280]
+            - cell "$17.3K - $64.7K" [ref=e281]
+          - row "12:00 - 13:00 1,034,033 +149,866 +16.9% 902,527 +58,086 +6.9% $14.4K - $54.2K" [ref=e282]:
+            - cell "12:00 - 13:00" [ref=e283]
+            - cell "1,034,033" [ref=e284]
+            - cell "+149,866" [ref=e285]
+            - cell "+16.9%" [ref=e286]
+            - cell "902,527" [ref=e287]
+            - cell "+58,086" [ref=e288]
+            - cell "+6.9%" [ref=e289]
+            - cell "$14.4K - $54.2K" [ref=e290]
+          - row "11:00 - 12:00 884,167 - - 844,441 - - $9K - $33.8K" [ref=e291]:
+            - cell "11:00 - 12:00" [ref=e292]
+            - cell "884,167" [ref=e293]
+            - cell "-" [ref=e294]
+            - cell "-" [ref=e295]
+            - cell "844,441" [ref=e296]
+            - cell "-" [ref=e297]
+            - cell "-" [ref=e298]
+            - cell "$9K - $33.8K" [ref=e299]
+        - rowgroup [ref=e300]:
+          - row "1,772,852 1,194,696 $466.4K - $1.7M" [ref=e301]:
+            - cell [ref=e302]
+            - cell "1,772,852" [ref=e303]
+            - cell [ref=e304]
+            - cell [ref=e305]
+            - cell "1,194,696" [ref=e306]
+            - cell [ref=e307]
+            - cell [ref=e308]
+            - cell "$466.4K - $1.7M" [ref=e309]
+    - generic [ref=e310]:
+      - generic [ref=e312]:
+        - generic [ref=e313]:
+          - heading "Most Played Maps" [level=2] [ref=e315]:
+            - link "Most Played Maps" [ref=e316] [cursor=pointer]:
+              - /url: /creative
+          - generic [ref=e317]:
+            - generic [ref=e318]: Players Now
+            - generic [ref=e319]: All-Time Peak
+        - link "Battle Royale 330,860 1,564,528" [ref=e320] [cursor=pointer]:
+          - /url: /island/experience_br
+          - generic [ref=e321]: Battle Royale
+          - generic [ref=e322]:
+            - generic [ref=e323]: 330,860
+            - generic [ref=e324]: 1,564,528
+        - link "Reload 87,313 253,097" [ref=e325] [cursor=pointer]:
+          - /url: /island/experience_reload
+          - generic [ref=e326]: Reload
+          - generic [ref=e327]:
+            - generic [ref=e328]: 87,313
+            - generic [ref=e329]: 253,097
+        - link "GO UP FOR BRAINROTS 30,581 362,337" [ref=e330] [cursor=pointer]:
+          - /url: /island/7875-7934-3852
+          - generic [ref=e331]: GO UP FOR BRAINROTS
+          - generic [ref=e332]:
+            - generic [ref=e333]: 30,581
+            - generic [ref=e334]: 362,337
+        - link "Fortnite OG 28,813 735,088" [ref=e335] [cursor=pointer]:
+          - /url: /island/experience_og
+          - generic [ref=e336]: Fortnite OG
+          - generic [ref=e337]:
+            - generic [ref=e338]: 28,813
+            - generic [ref=e339]: 735,088
+        - link "STEAL THE BRAINROT 17,563 1,087,974" [ref=e340] [cursor=pointer]:
+          - /url: /island/3225-0366-8885
+          - generic [ref=e341]: STEAL THE BRAINROT
+          - generic [ref=e342]:
+            - generic [ref=e343]: 17,563
+            - generic [ref=e344]: 1,087,974
+        - link "Star Wars Droid Tycoon 16,814 124,592" [ref=e345] [cursor=pointer]:
+          - /url: /island/7865-8305-9184
+          - generic [ref=e346]: Star Wars Droid Tycoon
+          - generic [ref=e347]:
+            - generic [ref=e348]: 16,814
+            - generic [ref=e349]: 124,592
+        - link "Blitz Royale 15,580 531,457" [ref=e350] [cursor=pointer]:
+          - /url: /island/experience_blitz
+          - generic [ref=e351]: Blitz Royale
+          - generic [ref=e352]:
+            - generic [ref=e353]: 15,580
+            - generic [ref=e354]: 531,457
+        - link "LEGO Fortnite Odyssey 15,188 2,447,763" [ref=e355] [cursor=pointer]:
+          - /url: /island/playlist_juno
+          - generic [ref=e356]: LEGO Fortnite Odyssey
+          - generic [ref=e357]:
+            - generic [ref=e358]: 15,188
+            - generic [ref=e359]: 2,447,763
+        - link "🐐 GO GOATED! Zone Wars 🌀 11,350 111,777" [ref=e360] [cursor=pointer]:
+          - /url: /island/3305-1551-7747
+          - generic [ref=e361]: 🐐 GO GOATED! Zone Wars 🌀
+          - generic [ref=e362]:
+            - generic [ref=e363]: 11,350
+            - generic [ref=e364]: 111,777
+        - link "CRAZY RED VS BLUE 🔴🔵 10,573 163,049" [ref=e365] [cursor=pointer]:
+          - /url: /island/2898-7886-8847
+          - generic [ref=e366]: CRAZY RED VS BLUE 🔴🔵
+          - generic [ref=e367]:
+            - generic [ref=e368]: 10,573
+            - generic [ref=e369]: 163,049
+        - link "More" [ref=e371] [cursor=pointer]:
+          - /url: /creative
+      - generic [ref=e373]:
+        - generic [ref=e374]:
+          - heading "Top Creators" [level=2] [ref=e376]:
+            - link "Top Creators" [ref=e377] [cursor=pointer]:
+              - /url: /creators
+          - generic [ref=e378]:
+            - generic [ref=e379]: Players Now
+            - generic [ref=e380]: Minutes Played
+        - link "epic 495,296 1.5T" [ref=e381] [cursor=pointer]:
+          - /url: /creator/epic
+          - generic [ref=e382]: epic
+          - generic [ref=e383]:
+            - generic [ref=e384]: 495,296
+            - generic [ref=e385]: 1.5T
+        - link "ferins 48,068 32B" [ref=e386] [cursor=pointer]:
+          - /url: /creator/ferins
+          - generic [ref=e387]: ferins
+          - generic [ref=e388]:
+            - generic [ref=e389]: 48,068
+            - generic [ref=e390]: 32B
+        - link "hive 25,037 30.6B" [ref=e391] [cursor=pointer]:
+          - /url: /creator/hive
+          - generic [ref=e392]: hive
+          - generic [ref=e393]:
+            - generic [ref=e394]: 25,037
+            - generic [ref=e395]: 30.6B
+        - link "epiclabs 18,431 3.9B" [ref=e396] [cursor=pointer]:
+          - /url: /creator/epiclabs
+          - generic [ref=e397]: epiclabs
+          - generic [ref=e398]:
+            - generic [ref=e399]: 18,431
+            - generic [ref=e400]: 3.9B
+        - link "rvb 16,620 37.3B" [ref=e401] [cursor=pointer]:
+          - /url: /creator/rvb
+          - generic [ref=e402]: rvb
+          - generic [ref=e403]:
+            - generic [ref=e404]: 16,620
+            - generic [ref=e405]: 37.3B
+        - link "theboydilly 11,891 33.6B" [ref=e406] [cursor=pointer]:
+          - /url: /creator/theboydilly
+          - generic [ref=e407]: theboydilly
+          - generic [ref=e408]:
+            - generic [ref=e409]: 11,891
+            - generic [ref=e410]: 33.6B
+        - link "goodgamers 11,105 26.4B" [ref=e411] [cursor=pointer]:
+          - /url: /creator/goodgamers
+          - generic [ref=e412]: goodgamers
+          - generic [ref=e413]:
+            - generic [ref=e414]: 11,105
+            - generic [ref=e415]: 26.4B
+        - link "bullseye 10,332 38.7B" [ref=e416] [cursor=pointer]:
+          - /url: /creator/bullseye
+          - generic [ref=e417]: bullseye
+          - generic [ref=e418]:
+            - generic [ref=e419]: 10,332
+            - generic [ref=e420]: 38.7B
+        - link "hmos 9,559 524.4M" [ref=e421] [cursor=pointer]:
+          - /url: /creator/hmos
+          - generic [ref=e422]: hmos
+          - generic [ref=e423]:
+            - generic [ref=e424]: 9,559
+            - generic [ref=e425]: 524.4M
+        - link "neverty7 9,011 2.2B" [ref=e426] [cursor=pointer]:
+          - /url: /creator/neverty7
+          - generic [ref=e427]: neverty7
+          - generic [ref=e428]:
+            - generic [ref=e429]: 9,011
+            - generic [ref=e430]: 2.2B
+        - link "More" [ref=e432] [cursor=pointer]:
+          - /url: /creators
+    - generic [ref=e433]:
+      - generic [ref=e435]:
+        - generic [ref=e436]:
+          - heading "Popular Releases" [level=2] [ref=e438]:
+            - link "Popular Releases" [ref=e439] [cursor=pointer]:
+              - /url: /creative?release=week
+          - generic [ref=e440]:
+            - generic [ref=e441]: Players Now
+            - generic [ref=e442]: All-Time Peak
+        - link "FUTOX 1V1 BUILD FIGHTS 836 882" [ref=e443] [cursor=pointer]:
+          - /url: /island/8651-6941-5648
+          - generic [ref=e444]: FUTOX 1V1 BUILD FIGHTS
+          - generic [ref=e445]:
+            - generic [ref=e446]: "836"
+            - generic [ref=e447]: "882"
+        - link "+1 SPEED KEYBOARD ESCAPE [ASMR] 740 766" [ref=e448] [cursor=pointer]:
+          - /url: /island/1931-6763-0020
+          - generic [ref=e449]: +1 SPEED KEYBOARD ESCAPE [ASMR]
+          - generic [ref=e450]:
+            - generic [ref=e451]: "740"
+            - generic [ref=e452]: "766"
+        - link "Lucky Block Go! 369 510" [ref=e453] [cursor=pointer]:
+          - /url: /island/4122-5841-2926
+          - generic [ref=e454]: Lucky Block Go!
+          - generic [ref=e455]:
+            - generic [ref=e456]: "369"
+            - generic [ref=e457]: "510"
+        - link "DRIVE [NEW] 187 188" [ref=e458] [cursor=pointer]:
+          - /url: /island/0898-9398-7998
+          - generic [ref=e459]: DRIVE [NEW]
+          - generic [ref=e460]:
+            - generic [ref=e461]: "187"
+            - generic [ref=e462]: "188"
+        - link "UNC HUGE SUPER TRICKSHOT 181 470" [ref=e463] [cursor=pointer]:
+          - /url: /island/6163-5633-5073
+          - generic [ref=e464]: UNC HUGE SUPER TRICKSHOT
+          - generic [ref=e465]:
+            - generic [ref=e466]: "181"
+            - generic [ref=e467]: "470"
+        - link "RIVALS RED VS BLUE 🔴🔵 CRAZY GUNS 🔥🎯 164 164" [ref=e468] [cursor=pointer]:
+          - /url: /island/1754-7779-5614
+          - generic [ref=e469]: RIVALS RED VS BLUE 🔴🔵 CRAZY GUNS 🔥🎯
+          - generic [ref=e470]:
+            - generic [ref=e471]: "164"
+            - generic [ref=e472]: "164"
+        - link "UNC UNC TRICKSHOT UNCCCCC 163 183" [ref=e473] [cursor=pointer]:
+          - /url: /island/7045-4995-3342
+          - generic [ref=e474]: UNC UNC TRICKSHOT UNCCCCC
+          - generic [ref=e475]:
+            - generic [ref=e476]: "163"
+            - generic [ref=e477]: "183"
+        - link "Blast Water For Brainrots 140 164" [ref=e478] [cursor=pointer]:
+          - /url: /island/4697-7617-4615
+          - generic [ref=e479]: Blast Water For Brainrots
+          - generic [ref=e480]:
+            - generic [ref=e481]: "140"
+            - generic [ref=e482]: "164"
+        - link "⚡FAST 1V1V1 RELOAD 123 683" [ref=e483] [cursor=pointer]:
+          - /url: /island/9872-1320-5107
+          - generic [ref=e484]: ⚡FAST 1V1V1 RELOAD
+          - generic [ref=e485]:
+            - generic [ref=e486]: "123"
+            - generic [ref=e487]: "683"
+        - link "RED VS BLUE 🔴🔵 EVERY SECRET GUN 🎯🔥 113 176" [ref=e488] [cursor=pointer]:
+          - /url: /island/2400-1145-0155
+          - generic [ref=e489]: RED VS BLUE 🔴🔵 EVERY SECRET GUN 🎯🔥
+          - generic [ref=e490]:
+            - generic [ref=e491]: "113"
+            - generic [ref=e492]: "176"
+        - link "More" [ref=e494] [cursor=pointer]:
+          - /url: /creative?release=week
+      - generic [ref=e496]:
+        - generic [ref=e497]:
+          - heading "Top New Creators" [level=2] [ref=e499]:
+            - link "Top New Creators" [ref=e500] [cursor=pointer]:
+              - /url: /creators?lastweek
+          - generic [ref=e501]:
+            - generic [ref=e502]: Players Now
+            - generic [ref=e503]: Minutes Played
+        - link "dinheiro 26 127.1K" [ref=e504] [cursor=pointer]:
+          - /url: /creator/dinheiro
+          - generic [ref=e505]: dinheiro
+          - generic [ref=e506]:
+            - generic [ref=e507]: "26"
+            - generic [ref=e508]: 127.1K
+        - link "eyefront 20 16.3K" [ref=e509] [cursor=pointer]:
+          - /url: /creator/eyefront
+          - generic [ref=e510]: eyefront
+          - generic [ref=e511]:
+            - generic [ref=e512]: "20"
+            - generic [ref=e513]: 16.3K
+        - link "1dex 17 17.5K" [ref=e514] [cursor=pointer]:
+          - /url: /creator/1dex
+          - generic [ref=e515]: 1dex
+          - generic [ref=e516]:
+            - generic [ref=e517]: "17"
+            - generic [ref=e518]: 17.5K
+        - link "rtxstudio 14 123.6K" [ref=e519] [cursor=pointer]:
+          - /url: /creator/rtxstudio
+          - generic [ref=e520]: rtxstudio
+          - generic [ref=e521]:
+            - generic [ref=e522]: "14"
+            - generic [ref=e523]: 123.6K
+        - link "punchorama 7 1.5K" [ref=e524] [cursor=pointer]:
+          - /url: /creator/punchorama
+          - generic [ref=e525]: punchorama
+          - generic [ref=e526]:
+            - generic [ref=e527]: "7"
+            - generic [ref=e528]: 1.5K
+        - link "swervestudios 5 50.5K" [ref=e529] [cursor=pointer]:
+          - /url: /creator/swervestudios
+          - generic [ref=e530]: swervestudios
+          - generic [ref=e531]:
+            - generic [ref=e532]: "5"
+            - generic [ref=e533]: 50.5K
+        - link "blackyyyy 3 41" [ref=e534] [cursor=pointer]:
+          - /url: /creator/blackyyyy
+          - generic [ref=e535]: blackyyyy
+          - generic [ref=e536]:
+            - generic [ref=e537]: "3"
+            - generic [ref=e538]: "41"
+        - link "pisth_yt 3 2.2K" [ref=e539] [cursor=pointer]:
+          - /url: /creator/pisth_yt
+          - generic [ref=e540]: pisth_yt
+          - generic [ref=e541]:
+            - generic [ref=e542]: "3"
+            - generic [ref=e543]: 2.2K
+        - link "cryoshrimp 2 2.2K" [ref=e544] [cursor=pointer]:
+          - /url: /creator/cryoshrimp
+          - generic [ref=e545]: cryoshrimp
+          - generic [ref=e546]:
+            - generic [ref=e547]: "2"
+            - generic [ref=e548]: 2.2K
+        - link "n4isix 2 1.8K" [ref=e549] [cursor=pointer]:
+          - /url: /creator/n4isix
+          - generic [ref=e550]: n4isix
+          - generic [ref=e551]:
+            - generic [ref=e552]: "2"
+            - generic [ref=e553]: 1.8K
+        - link "More" [ref=e555] [cursor=pointer]:
+          - /url: /creators?lastweek
+    - generic [ref=e556]:
+      - heading "Creator count by earnings" [level=2] [ref=e557]
+      - generic [ref=e558]:
+        - generic [ref=e559]:
+          - generic [ref=e560]: 64,456 (87.73%)
+          - generic [ref=e561]: < $1K
+        - generic [ref=e562]:
+          - generic [ref=e563]: 6,021 (8.2%)
+          - generic [ref=e564]: $1K - $10K
+        - generic [ref=e565]:
+          - generic [ref=e566]: 2,159 (2.94%)
+          - generic [ref=e567]: $10K - $100K
+        - generic [ref=e568]:
+          - generic [ref=e569]: 472 (0.64%)
+          - generic [ref=e570]: $100K - $300K
+        - generic [ref=e571]:
+          - generic [ref=e572]: 249 (0.34%)
+          - generic [ref=e573]: $300K - $1M
+        - generic [ref=e574]:
+          - generic [ref=e575]: 77 (0.1%)
+          - generic [ref=e576]: $1M - $3M
+        - generic [ref=e577]:
+          - generic [ref=e578]: 18 (0.02%)
+          - generic [ref=e579]: $3M - $10M
+        - generic [ref=e580]:
+          - generic [ref=e581]: 15 (0.02%)
+          - generic [ref=e582]: $10M+
+    - generic [ref=e583]:
+      - heading "Creative Stats" [level=2] [ref=e584]
+      - generic [ref=e585]:
+        - generic [ref=e586]:
+          - generic [ref=e587]: Creators
+          - generic [ref=e588]: 73,467
+        - generic [ref=e589]:
+          - generic [ref=e590]: Maps
+          - generic [ref=e591]: 529,125
+        - generic [ref=e592]:
+          - generic [ref=e593]: Average maps per creator
+          - generic [ref=e594]: "7.2"
+        - generic [ref=e595]:
+          - generic [ref=e596]: Currently played maps
+          - generic [ref=e597]: 6,228
+        - generic [ref=e598]:
+          - generic [ref=e599]: LEGO maps
+          - generic [ref=e600]: 4,597
+        - generic [ref=e601]:
+          - generic [ref=e602]: Rocket Racing maps
+          - generic [ref=e603]: 3,934
+        - generic [ref=e604]:
+          - generic [ref=e605]: Fall Guys maps
+          - generic [ref=e606]: 4,899
+        - generic [ref=e607]:
+          - generic [ref=e608]: TMNT maps
+          - generic [ref=e609]: 7,872
+        - generic [ref=e610]:
+          - generic [ref=e611]: TWDU maps
+          - generic [ref=e612]: 2,716
+        - generic [ref=e613]:
+          - generic [ref=e614]: Squid Game maps
+          - generic [ref=e615]: 2,396
+        - generic [ref=e616]:
+          - generic [ref=e617]: KPDH maps
+          - generic [ref=e618]: 7,466
+        - generic [ref=e619]:
+          - generic [ref=e620]: Star Wars maps
+          - generic [ref=e621]: 3,405
+    - generic [ref=e622]:
+      - heading "Last 24 Hours" [level=2] [ref=e623]
+      - generic [ref=e624]:
+        - generic [ref=e625]:
+          - generic [ref=e626]: New creators
+          - generic [ref=e627]:
+            - text: "28"
+            - generic [ref=e628]: 93.7%
+        - generic [ref=e629]:
+          - generic [ref=e630]: New maps
+          - generic [ref=e631]:
+            - text: "452"
+            - generic [ref=e632]: 1.6%
+        - generic [ref=e633]:
+          - generic [ref=e634]: Map updates
+          - generic [ref=e635]:
+            - text: 2K
+            - generic [ref=e636]: 8.1%
+        - generic [ref=e637]:
+          - generic [ref=e638]: Favorites
+          - generic [ref=e639]:
+            - text: 820.1K
+            - generic [ref=e640]: 6.4%
+        - generic [ref=e641]:
+          - generic [ref=e642]: Recommendations
+          - generic [ref=e643]:
+            - text: 261.3K
+            - generic [ref=e644]: 12.6%
+        - generic [ref=e645]:
+          - generic [ref=e646]: Total playtime
+          - generic [ref=e647]:
+            - text: 28.6M hrs
+            - generic [ref=e648]: 10.6%
+        - generic [ref=e649]:
+          - generic [ref=e650]: Average session time
+          - generic [ref=e651]:
+            - text: 12.54 min
+            - generic [ref=e652]: 4.3%
+        - generic [ref=e653]:
+          - generic [ref=e654]: Sessions
+          - generic [ref=e655]:
+            - text: 136.7M
+            - generic [ref=e656]: 6.1%
+        - generic [ref=e657]:
+          - generic [ref=e658]: Day 1 retention
+          - generic [ref=e659]:
+            - text: 8.63%
+            - generic [ref=e660]: 2.5%
+        - generic [ref=e661]:
+          - generic [ref=e662]: Day 7 retention
+          - generic [ref=e663]:
+            - text: 2.76%
+            - generic [ref=e664]: 9.2%
+        - generic [ref=e665]:
+          - generic [ref=e666]: Disabled maps
+          - generic [ref=e667]:
+            - text: "249"
+            - generic [ref=e668]: 50%
+    - generic [ref=e669]:
+      - generic [ref=e670]:
+        - heading "Map Releases Over Time" [level=2] [ref=e671]
+        - generic [ref=e673] [cursor=pointer]: "- Filter by tag -"
+      - generic [ref=e675]:
+        - generic [ref=e676] [cursor=pointer]: 1W
+        - generic [ref=e677] [cursor=pointer]: 1M
+        - generic [ref=e678] [cursor=pointer]: 1Y
+        - generic [ref=e679] [cursor=pointer]: ALL
+        - generic [ref=e681] [cursor=pointer]:
+          - checkbox "Show cumulative" [ref=e682]
+          - text: Show cumulative
+    - generic [ref=e683]:
+      - generic [ref=e685]:
+        - heading "Epic vs UGC" [level=2] [ref=e686]
+        - generic [ref=e690]:
+          - generic [ref=e691]:
+            - generic [ref=e692]: 58.5%
+            - generic [ref=e693]: 514.1K
+            - generic [ref=e694]: Epic
+          - generic [ref=e695]:
+            - generic [ref=e696]: 41.5%
+            - generic [ref=e697]: 364K
+            - generic [ref=e698]: UGC
+      - generic [ref=e700]:
+        - heading "Build vs Zero Build" [level=2] [ref=e701]
+        - generic [ref=e705]:
+          - generic [ref=e706]:
+            - generic [ref=e707]: 54.3%
+            - generic [ref=e708]: 245.6K
+            - generic [ref=e709]: Build
+          - generic [ref=e710]:
+            - generic [ref=e711]: 45.7%
+            - generic [ref=e712]: 206.8K
+            - generic [ref=e713]: Zero Build
+      - generic [ref=e715]:
+        - heading "Ranked vs Non-Ranked" [level=2] [ref=e716]
+        - generic [ref=e720]:
+          - generic [ref=e721]:
+            - generic [ref=e722]: 13%
+            - generic [ref=e723]: 58.9K
+            - generic [ref=e724]: Ranked
+          - generic [ref=e725]:
+            - generic [ref=e726]: 87%
+            - generic [ref=e727]: 393.6K
+            - generic [ref=e728]: Non-Ranked
+    - generic [ref=e729]:
+      - generic [ref=e731]:
+        - heading "BR Modes" [level=2] [ref=e734]
+        - generic [ref=e735]:
+          - generic [ref=e736]: Battle Royale
+          - generic [ref=e739]: 71.6%
+        - generic [ref=e740]:
+          - generic [ref=e741]: Blitz Royale
+          - generic [ref=e744]: 3.4%
+        - generic [ref=e745]:
+          - generic [ref=e746]: Reload
+          - generic [ref=e749]: 18.7%
+        - generic [ref=e750]:
+          - generic [ref=e751]: OG
+          - generic [ref=e754]: 6.3%
+      - generic [ref=e756]:
+        - heading "Party Size" [level=2] [ref=e759]
+        - generic [ref=e760]:
+          - generic [ref=e761]: Solo
+          - generic [ref=e764]: 33.6%
+        - generic [ref=e765]:
+          - generic [ref=e766]: Duo
+          - generic [ref=e769]: 35.5%
+        - generic [ref=e770]:
+          - generic [ref=e771]: Trio
+          - generic [ref=e774]: 8.6%
+        - generic [ref=e775]:
+          - generic [ref=e776]: Squad
+          - generic [ref=e779]: 22.3%
+    - generic [ref=e780]:
+      - generic [ref=e782]:
+        - generic [ref=e783]:
+          - heading "Most Played Genres" [level=2] [ref=e785]:
+            - link "Most Played Genres" [ref=e786] [cursor=pointer]:
+              - /url: /player-count?genres
+          - generic [ref=e788]: Players Now
+        - link "Just For Fun 210,817" [ref=e789] [cursor=pointer]:
+          - /url: /creative?tag=28
+          - generic [ref=e790]: Just For Fun
+          - generic [ref=e792]: 210,817
+        - link "Tycoon 126,904" [ref=e793] [cursor=pointer]:
+          - /url: /creative?tag=23
+          - generic [ref=e794]: Tycoon
+          - generic [ref=e796]: 126,904
+        - link "PvP 123,342" [ref=e797] [cursor=pointer]:
+          - /url: /creative?tag=3
+          - generic [ref=e798]: PvP
+          - generic [ref=e800]: 123,342
+        - link "Casual 120,557" [ref=e801] [cursor=pointer]:
+          - /url: /creative?tag=20
+          - generic [ref=e802]: Casual
+          - generic [ref=e804]: 120,557
+        - link "Simulator 118,606" [ref=e805] [cursor=pointer]:
+          - /url: /creative?tag=17
+          - generic [ref=e806]: Simulator
+          - generic [ref=e808]: 118,606
+        - link "Practice 106,224" [ref=e809] [cursor=pointer]:
+          - /url: /creative?tag=2
+          - generic [ref=e810]: Practice
+          - generic [ref=e812]: 106,224
+        - link "More" [ref=e814] [cursor=pointer]:
+          - /url: /player-count?genres
+      - generic [ref=e816]:
+        - heading "Average Concurrent Plays Per Day" [level=2] [ref=e819]
+        - generic [ref=e820]:
+          - generic [ref=e821]: Sunday
+          - generic [ref=e824]: 1,031,601
+        - generic [ref=e825]:
+          - generic [ref=e826]: Monday
+          - generic [ref=e829]: 774,113
+        - generic [ref=e830]:
+          - generic [ref=e831]: Tuesday
+          - generic [ref=e834]: 730,389
+        - generic [ref=e835]:
+          - generic [ref=e836]: Wednesday
+          - generic [ref=e839]: 726,425
+        - generic [ref=e840]:
+          - generic [ref=e841]: Thursday
+          - generic [ref=e844]: 706,405
+        - generic [ref=e845]:
+          - generic [ref=e846]: Friday
+          - generic [ref=e849]: 813,357
+        - generic [ref=e850]:
+          - generic [ref=e851]: Saturday
+          - generic [ref=e854]: 976,424
+    - generic [ref=e855]:
+      - generic [ref=e857]:
+        - generic [ref=e858]:
+          - heading "Most Time In Discovery (Homebar)" [level=2] [ref=e860]
+          - generic [ref=e862]: Hours
+        - generic [ref=e863]:
+          - generic [ref=e864] [cursor=pointer]: 1D
+          - generic [ref=e865] [cursor=pointer]: 1W
+          - generic [ref=e866] [cursor=pointer]: 1M
+        - generic [ref=e867]:
+          - link "Fortnite OG 17" [ref=e868] [cursor=pointer]:
+            - /url: /island/experience_og
+            - generic [ref=e869]: Fortnite OG
+            - generic [ref=e870]: "17"
+          - link "Battle Royale 17" [ref=e871] [cursor=pointer]:
+            - /url: /island/experience_br
+            - generic [ref=e872]: Battle Royale
+            - generic [ref=e873]: "17"
+          - link "Reload 17" [ref=e874] [cursor=pointer]:
+            - /url: /island/experience_reload
+            - generic [ref=e875]: Reload
+            - generic [ref=e876]: "17"
+          - link "Blitz Royale 17" [ref=e877] [cursor=pointer]:
+            - /url: /island/experience_blitz
+            - generic [ref=e878]: Blitz Royale
+            - generic [ref=e879]: "17"
+          - link "PARTY GOLF ⛳ 0" [ref=e880] [cursor=pointer]:
+            - /url: /island/8144-9733-4847
+            - generic [ref=e881]: PARTY GOLF ⛳
+            - generic [ref=e882]: "0"
+      - generic [ref=e884]:
+        - generic [ref=e885]:
+          - heading "Most Time In Discovery (Epic's Picks)" [level=2] [ref=e887]
+          - generic [ref=e889]: Hours
+        - generic [ref=e890]:
+          - generic [ref=e891] [cursor=pointer]: 1D
+          - generic [ref=e892] [cursor=pointer]: 1W
+          - generic [ref=e893] [cursor=pointer]: 1M
+        - generic [ref=e894]:
+          - link "JOY OF PAINTING 🎨 [BOB ROSS] 24" [ref=e895] [cursor=pointer]:
+            - /url: /island/7655-4653-6419
+            - generic [ref=e896]: JOY OF PAINTING 🎨 [BOB ROSS]
+            - generic [ref=e897]: "24"
+          - link "💀Turbo Killer Experience/Carpenter Brut 24" [ref=e898] [cursor=pointer]:
+            - /url: /island/7483-9653-6785
+            - generic [ref=e899]: 💀Turbo Killer Experience/Carpenter Brut
+            - generic [ref=e900]: "24"
+          - link "PARTY GOLF ⛳ 24" [ref=e901] [cursor=pointer]:
+            - /url: /island/8144-9733-4847
+            - generic [ref=e902]: PARTY GOLF ⛳
+            - generic [ref=e903]: "24"
+          - link "GALACTIC PROP HUNT 🦆👨‍🚀 24" [ref=e904] [cursor=pointer]:
+            - /url: /island/7818-6759-9682
+            - generic [ref=e905]: GALACTIC PROP HUNT 🦆👨‍🚀
+            - generic [ref=e906]: "24"
+  - contentinfo [ref=e908]:
+    - link "Contact" [ref=e909] [cursor=pointer]:
+      - /url: https://x.com/FortniteDotGG
+    - link "About" [ref=e910] [cursor=pointer]:
+      - /url: /about
+    - link "Privacy" [ref=e911] [cursor=pointer]:
+      - /url: /legal?privacy
+    - link "Terms" [ref=e912] [cursor=pointer]:
+      - /url: /legal?terms
+  - dialog "Fortnite.GG asks for your consent to use your personal data for the following purposes:" [active] [ref=e917]:
+    - generic [ref=e919]:
+      - generic [ref=e920]:
+        - img "Welcome to Fortnite.GG" [ref=e923]
+        - heading "Fortnite.GG asks for your consent to use your personal data for the following purposes:" [level=1] [ref=e924]
+      - list [ref=e926]:
+        - listitem [ref=e927]:
+          - img [ref=e930]
+          - generic [ref=e932]: Personalised advertising and content, advertising and content measurement, audience research and services development
+        - listitem [ref=e933]:
+          - img [ref=e936]
+          - generic [ref=e938]: Store and/or access information on a device
+      - button "Learn more" [ref=e939] [cursor=pointer]:
+        - img [ref=e942]
+        - generic [ref=e944]: Learn more
+      - generic [ref=e945]:
+        - paragraph [ref=e946]:
+          - text: Your personal data will be processed and information from your device (cookies, unique identifiers, and other device data) may be stored by, accessed by and shared with 637 partners, or used specifically by this site. We and our partners may use precise geolocation data.
+          - button "List of partners." [ref=e947] [cursor=pointer]
+        - paragraph [ref=e948]: Some vendors may process your personal data on the basis of legitimate interest, which you can object to by managing your options below. Look for a link at the bottom of this page or in the site menu to manage or withdraw consent in privacy and cookie settings.
+    - generic [ref=e951]:
+      - button "Consent" [ref=e952] [cursor=pointer]:
+        - paragraph [ref=e954]: Consent
+      - button "Manage options" [ref=e955] [cursor=pointer]:
+        - paragraph [ref=e957]: Manage options
